@@ -15,7 +15,7 @@ from flask import Flask, jsonify, request, Response
 # ═════════════════════════════════════════════
 # CONFIG
 # ═════════════════════════════════════════════
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "enter your bot token")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "9132775634:AAG-j9b_n0KBSsqz8WLAxKgZ4zKQab6-yYU")
 ADMIN_IDS = [8498419947, 7110890463]
 
 STATUS_KEY = os.environ.get("STATUS_KEY", "").strip()        # optional: /status?key=...
